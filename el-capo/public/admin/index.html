@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>El Capo — Admin</title><link rel="stylesheet" href="/style.css"></head><body><main class="w" style="padding-block:28px;max-width:1100px">
+<p class="logo">EL CAPO</p><p id="msg" role="status"></p>
+<form id="login"><label>Password<input type="password" name="password" required autocomplete="current-password"></label><button class="btn full">Log in</button></form>
+<div id="app" hidden>
+<nav class="side"><button class="chip" data-tab="products" aria-pressed="true">Products</button><button class="chip" data-tab="orders" aria-pressed="false">Orders</button><button class="chip" id="logout">Log out</button></nav><div>
+<section id="products" style="padding:0"><button class="btn" id="new">Add Product</button>
+<form id="f" hidden><label>Name<input name="name" required></label><label>Description<textarea name="description" rows="4" dir="auto"></textarea></label>
+<label>Category<select name="category"><option value="Homme">Men</option><option value="Femme">Women</option></select></label>
+<label>Subcategory<select name="type"><option value="">None</option><option>T-shirts</option><option>Tops</option><option>Shirts</option><option>Hoodies</option><option>Sweatshirts</option><option>Jackets</option><option>Jeans</option><option>Pants</option><option>Tracksuits</option><option>Sets</option><option>Shorts</option><option>Dresses</option><option>Accessories</option></select></label><label>Collection name (optional)<input name="collection" maxlength="40"></label>
+<label>Price (DT)<input name="price" type="number" step="0.001" min="0.001" required></label><label>Discounted price (DT, optional)<input name="salePrice" type="number" step="0.001" min="0.001"></label>
+<div id="pics" class="thumbs"></div><p>Tap × to remove a photo, ★ to make it the main one.</p>
+<label>Upload photos<input name="files" type="file" accept="image/*" multiple></label>
+<label><input type="checkbox" name="inStock" style="display:inline;width:auto"> In stock</label><label><input type="checkbox" name="isNew" style="display:inline;width:auto"> New arrival</label><label><input type="checkbox" name="bestSeller" style="display:inline;width:auto"> Best seller</label>
+<button class="btn full" id="save">Save</button> <button type="button" class="btn" id="cancel">Cancel</button></form><div id="list"></div></section>
+<section id="orders" style="padding:0" hidden></section></div></div></main><script src="/admin/admin.js"></script></body></html>

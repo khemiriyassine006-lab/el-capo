@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Capo — Mode homme, maquillage et accessoires femme en Tunisie</title>
+<meta name="description" content="Vêtements et tenues pour homme, maquillage et accessoires pour femme. Livraison 24–48 h à Tunis, 72 h ailleurs, paiement à la porte.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&family=Tajawal:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="shop.css">
+</head><body>
+<div class="top">Paiement à la livraison · Tunis en 24–48 h · Ailleurs en 72 h</div>
+<header class="site"><div class="bar"><button type="button" id="burger" aria-label="Menu" aria-expanded="false">☰</button><a class="logo" href="#">EL CAPO</a>
+<form id="search" role="search"><input type="search" name="q" placeholder="Rechercher un article" aria-label="Rechercher"></form>
+<div class="icons"><button type="button" id="account" aria-label="Mes coordonnées"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg></button><button type="button" data-cart aria-label="Panier"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4zM9 8V6a3 3 0 0 1 6 0v2"/></svg><span id="count">0</span></button></div></div>
+<nav id="menu"><a href="#">Accueil</a><div class="item"><a href="#c/Homme">Homme</a><button type="button" class="more" aria-label="Sous-catégories Homme">+</button><div class="mega"><a href="#c/Homme/T-shirts">T-shirts</a><a href="#c/Homme/Shirts">Chemises</a><a href="#c/Homme/Hoodies">Hoodies</a><a href="#c/Homme/Sweatshirts">Sweatshirts</a><a href="#c/Homme/Jackets">Vestes</a><a href="#c/Homme/Jeans">Jeans</a><a href="#c/Homme/Pants">Pantalons</a><a href="#c/Homme/Tracksuits">Survêtements</a><a href="#c/Homme/Sets">Ensembles</a><a href="#c/Homme/Shorts">Shorts</a><a href="#c/Homme/Accessories">Accessoires</a><a href="#c/Homme"><strong>Tout voir</strong></a></div></div><div class="item"><a href="#c/Femme">Femme</a><button type="button" class="more" aria-label="Sous-catégories Femme">+</button><div class="mega"><a href="#c/Femme/Tops">T-shirts et tops</a><a href="#c/Femme/Shirts">Chemises</a><a href="#c/Femme/Hoodies">Hoodies</a><a href="#c/Femme/Jackets">Vestes</a><a href="#c/Femme/Jeans">Jeans</a><a href="#c/Femme/Pants">Pantalons</a><a href="#c/Femme/Dresses">Robes</a><a href="#c/Femme/Sets">Ensembles</a><a href="#c/Femme/Accessories">Accessoires</a><a href="#c/Femme"><strong>Tout voir</strong></a></div></div><a href="#c/new">Nouveautés</a><a href="#c/collection">Collection</a><a href="#c/acc">Accessoires</a><a href="#c/sale" class="sale">Soldes</a></nav></header>
+<main id="view"><p class="w">Chargement de la boutique…</p></main>
+<footer><div class="w grid"><div><p class="logo">EL CAPO</p><p>L’élégance comme style de vie.</p></div><p><a href="#c/Homme">Homme</a><br><a href="#c/Femme">Femme</a><br><a href="#c/new">Nouveautés</a></p><p>Paiement à la livraison<br>Tunis : 24–48 h<br>Ailleurs : 72 h<br>Échange de taille gratuit sous 7 jours</p></div></footer>
+<dialog id="me" aria-label="Mes coordonnées"><button type="button" class="x" data-close aria-label="Fermer">×</button><h2>Mes coordonnées</h2><p>Aucun compte nécessaire. Elles restent sur cet appareil pour préremplir vos commandes.</p><form id="meform"><label>Nom complet<input name="full_name"></label><label>Téléphone<input name="phone" type="tel"></label><label>Ville<input name="city"></label><label>Adresse<input name="address"></label><button class="btn full">Enregistrer</button></form></dialog>
+<dialog id="product" aria-label="Détails du produit"></dialog>
+<dialog id="cart" aria-label="Panier"><button type="button" class="x" data-close aria-label="Fermer">×</button><h2>Votre panier</h2><div id="lines"></div><p id="total"></p><button type="button" class="btn full" id="checkout">Commander</button></dialog>
+<dialog id="order" aria-label="Commande"><button type="button" class="x" data-close aria-label="Fermer">×</button><h2>Votre commande</h2>
+<form name="commande" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="commande"><p hidden><input name="bot-field"></p>
+<input type="hidden" name="subject" value="Nouvelle commande El Capo"><input type="hidden" name="payment" value="Paiement à la livraison">
+<div id="summary"></div><p>Paiement en espèces à la livraison.</p>
+<textarea name="order_details" hidden></textarea><input type="hidden" name="order_total"><input type="hidden" name="delivery_fee">
+<label>Nom complet<input name="full_name" required minlength="3" autocomplete="name"></label>
+<label>Téléphone<input name="phone" type="tel" required autocomplete="tel" placeholder="8 chiffres" pattern="(\+216 ?)?[0-9]{2} ?[0-9]{3} ?[0-9]{3}"></label>
+<label>Gouvernorat<select name="governorate" required><option value="">Choisir</option><option>Ariana</option><option>Béja</option><option>Ben Arous</option><option>Bizerte</option><option>Gabès</option><option>Gafsa</option><option>Jendouba</option><option>Kairouan</option><option>Kasserine</option><option>Kébili</option><option>Le Kef</option><option>Mahdia</option><option>La Manouba</option><option>Médenine</option><option>Monastir</option><option>Nabeul</option><option>Sfax</option><option>Sidi Bouzid</option><option>Siliana</option><option>Sousse</option><option>Tataouine</option><option>Tozeur</option><option>Tunis</option><option>Zaghouan</option></select></label>
+<label>Ville<input name="city" required minlength="2" autocomplete="address-level2"></label>
+<label>Adresse complète<textarea name="address" required minlength="8" rows="3" autocomplete="street-address"></textarea></label>
+<p class="err" id="error" role="alert" hidden></p>
+<button class="btn full" id="send">Confirmer la commande</button></form>
+<p id="done" role="status" hidden>Merci, votre commande a bien été envoyée. Vous réglerez à la livraison.</p></dialog>
+<script src="app.js"></script>
+</body></html>
